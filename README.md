@@ -35,8 +35,7 @@
         "<a href="https://github.com/justinstimatze/calque">calque</a> — finds concepts defined in N places that silently diverged",
         "<a href="https://github.com/justinstimatze/defn">defn</a> — AI-native code database for Go",
         "<a href="https://github.com/justinstimatze/lexicon">lexicon</a> — lineage-grounded catalog of cognitive primitives",
-        "<a href="https://github.com/justinstimatze/costrel">costrel</a> — hands a stuck sub-task to a pricier consultant model",
-        "<a href="https://github.com/justinstimatze/AI_Diplomacy">AI_Diplomacy</a> — frontier LLMs play Diplomacy, wired for lexicon calls"
+        "<a href="https://github.com/justinstimatze/costrel">costrel</a> — hands a stuck sub-task to a pricier consultant model"
       ]
     },
     {
