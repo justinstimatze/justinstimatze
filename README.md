@@ -52,7 +52,8 @@
         "<a href="https://github.com/justinstimatze/cope">cope</a> — two-axis LLM output linter: voice card + structural checks",
         "<a href="https://github.com/justinstimatze/capitulant">capitulant</a> — stuck tasks as license to scope-creep (experimental)",
         "<a href="https://github.com/justinstimatze/couloir">couloir</a> — calibrates AI-coding maturity from observed CC behavior",
-        "<a href="https://github.com/justinstimatze/spar">spar</a> — plants a synthetic bug in your diff, checks if you catch it"
+        "<a href="https://github.com/justinstimatze/spar">spar</a> — plants a synthetic bug in your diff, checks if you catch it",
+        "<a href="https://github.com/justinstimatze/resection">resection</a> — two cold agents diff vision against implementation"
       ]
     },
     {
@@ -79,7 +80,9 @@
         "<a href="https://github.com/justinstimatze/trig">trig</a> — cross-refs a PostHog flag's rollout onto its Linear ticket",
         "<a href="https://github.com/justinstimatze/pellicle">pellicle</a> — a status report Claude writes into its own transcript",
         "<a href="https://github.com/justinstimatze/robotsyes">robotsyes</a> — reverse proxy for bot identity, rate limits, export",
-        "<a href="https://github.com/justinstimatze/ticketvoice">ticketvoice</a> — gates ticket prose through cope and basanite"
+        "<a href="https://github.com/justinstimatze/ticketvoice">ticketvoice</a> — gates ticket prose through cope and basanite",
+        "<a href="https://github.com/justinstimatze/keyway">keyway</a> — injects model/project CLAUDE.md content on hook events",
+        "<a href="https://github.com/justinstimatze/pennon">pennon</a> — Linear agent identity: actor=app, not your personal token"
       ]
     },
     {
@@ -144,7 +147,7 @@
   ],
   <strong>"metadata"</strong>: {
     <strong>"location"</strong>: "Berkeley, CA",
-    <strong>"lastUpdated"</strong>: "2026-09-08"
+    <strong>"lastUpdated"</strong>: "2026-09-13"
   }
 }
 </pre>
