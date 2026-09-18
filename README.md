@@ -126,19 +126,6 @@
       <strong>"description"</strong>: "Design patterns for hybrid LLM/deterministic loops."
     }
   ],
-  <strong>"engagements"</strong>: {
-    <strong>"primary"</strong>: {
-      <strong>"role"</strong>: "Research Engineer",
-      <strong>"organization"</strong>: "Current AI",
-      <strong>"project"</strong>: "<a href="https://aipotluck.org">aipotluck.org</a>"
-    },
-    <strong>"contributing"</strong>: [
-      {
-        <strong>"project"</strong>: "<a href="https://github.com/justinstimatze/buddy">buddy</a>",
-        <strong>"scope"</strong>: "TypeScript ports of slimemold and effigy"
-      }
-    ]
-  },
   <strong>"rateLimits"</strong>: {
     <strong>"inboundMeetings"</strong>: "&lt;= 2 per day"
   },
