@@ -35,7 +35,8 @@
         "<a href="https://github.com/justinstimatze/calque">calque</a> — finds concepts defined in N places that silently diverged",
         "<a href="https://github.com/justinstimatze/defn">defn</a> — AI-native code database for Go",
         "<a href="https://github.com/justinstimatze/lexicon">lexicon</a> — lineage-grounded catalog of cognitive primitives",
-        "<a href="https://github.com/justinstimatze/costrel">costrel</a> — hands a stuck sub-task to a pricier consultant model"
+        "<a href="https://github.com/justinstimatze/costrel">costrel</a> — hands a stuck sub-task to a pricier consultant model",
+        "<a href="https://github.com/justinstimatze/germline">germline</a> — laws, boundary, corpus, decision record for a repo"
       ]
     },
     {
@@ -53,7 +54,8 @@
         "<a href="https://github.com/justinstimatze/capitulant">capitulant</a> — stuck tasks as license to scope-creep (experimental)",
         "<a href="https://github.com/justinstimatze/couloir">couloir</a> — calibrates AI-coding maturity from observed CC behavior",
         "<a href="https://github.com/justinstimatze/spar">spar</a> — plants a synthetic bug in your diff, checks if you catch it",
-        "<a href="https://github.com/justinstimatze/resection">resection</a> — two cold agents diff vision against implementation"
+        "<a href="https://github.com/justinstimatze/resection">resection</a> — two cold agents diff vision against implementation",
+        "<a href="https://github.com/justinstimatze/tote">tote</a> — Claude Code hook that catches guesses stated as fact"
       ]
     },
     {
@@ -82,7 +84,10 @@
         "<a href="https://github.com/justinstimatze/robotsyes">robotsyes</a> — reverse proxy for bot identity, rate limits, export",
         "<a href="https://github.com/justinstimatze/ticketvoice">ticketvoice</a> — gates ticket prose through cope and basanite",
         "<a href="https://github.com/justinstimatze/keyway">keyway</a> — injects model/project CLAUDE.md content on hook events",
-        "<a href="https://github.com/justinstimatze/pennon">pennon</a> — Linear agent identity: actor=app, not your personal token"
+        "<a href="https://github.com/justinstimatze/pennon">pennon</a> — Linear agent identity: actor=app, not your personal token",
+        "<a href="https://github.com/justinstimatze/afferent">afferent</a> — exposes HRV, CO2, keystroke dynamics to Claude Code",
+        "<a href="https://github.com/justinstimatze/because">because</a> — surfaces a known cause when its symptom reappears",
+        "<a href="https://github.com/justinstimatze/linear-strict">linear-strict</a> — opinionated Linear MCP: description as state"
       ]
     },
     {
@@ -134,7 +139,7 @@
   ],
   <strong>"metadata"</strong>: {
     <strong>"location"</strong>: "Berkeley, CA",
-    <strong>"lastUpdated"</strong>: "2026-09-13"
+    <strong>"lastUpdated"</strong>: "2026-11-19"
   }
 }
 </pre>
