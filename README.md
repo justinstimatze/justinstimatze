@@ -24,25 +24,23 @@
   },
   <strong>"skills"</strong>: [
     {
-      <strong>"id"</strong>: "daily-drivers",
-      <strong>"name"</strong>: "Running in every session, right now",
-      <strong>"description"</strong>: "Hooks and tools wired into my own setup — not demos.",
+      <strong>"id"</strong>: "confirmed-running",
+      <strong>"name"</strong>: "Confirmed running, not just documented",
+      <strong>"description"</strong>: "Checked against real hook fires, not a config mention.",
       <strong>"tags"</strong>: ["claude-code", "hooks", "daily-driver"],
       <strong>"examples"</strong>: [
-        "<a href="https://github.com/justinstimatze/mcp-dispatch">mcp-dispatch</a> — local inter-agent messaging rail for MCP clients",
-        "<a href="https://github.com/justinstimatze/buddy">buddy</a> — a coding companion that reacts after every task",
-        "<a href="https://github.com/justinstimatze/onsetter">onsetter</a> — delivers a CLAUDE.md note at the Write/Edit it targets",
         "<a href="https://github.com/justinstimatze/weir">weir</a> — capability layer for Claude Code's Bash habits",
-        "<a href="https://github.com/justinstimatze/basanite">basanite</a> — vocab-tic detector for Claude Code output",
+        "<a href="https://github.com/justinstimatze/winze">winze</a> — knowledge base that audits its own accuracy",
         "<a href="https://github.com/justinstimatze/hindcast">hindcast</a> — calibrated wall-clock priors for Claude Code",
         "<a href="https://github.com/justinstimatze/slimemold">slimemold</a> — anti-sycophancy guardrail",
+        "<a href="https://github.com/justinstimatze/basanite">basanite</a> — vocab-tic detector for Claude Code output",
         "<a href="https://github.com/justinstimatze/because">because</a> — surfaces a known cause when its symptom reappears",
         "<a href="https://github.com/justinstimatze/asksweep">asksweep</a> — records open questions and deferred work in one file",
-        "<a href="https://github.com/justinstimatze/gantline">gantline</a> — lets a tmux Claude Code session read and run itself",
-        "<a href="https://github.com/justinstimatze/pockets">pockets</a> — a named clipboard for terminals and coding agents",
+        "<a href="https://github.com/justinstimatze/onsetter">onsetter</a> — delivers a CLAUDE.md note at the Write/Edit it targets",
+        "<a href="https://github.com/justinstimatze/mcp-dispatch">mcp-dispatch</a> — local inter-agent messaging rail for MCP clients",
         "<a href="https://github.com/justinstimatze/demurrage">demurrage</a> — prices what each Claude Code hook actually costs",
-        "<a href="https://github.com/justinstimatze/tafereel">tafereel</a> — tracks a fleet of coding agents' work in git refs",
-        "<a href="https://github.com/justinstimatze/claude-mv">claude-mv</a> — migrates Claude Code state across directory moves"
+        "<a href="https://github.com/justinstimatze/buddy">buddy</a> — a coding companion that reacts after every task",
+        "<a href="https://github.com/justinstimatze/gantline">gantline</a> — lets a tmux Claude Code session read and run itself"
       ]
     },
     {
@@ -70,7 +68,6 @@
       <strong>"examples"</strong>: [
         "<a href="https://github.com/justinstimatze/gemot">gemot</a> — structured deliberation MCP server",
         "<a href="https://github.com/justinstimatze/gemotvis">gemotvis</a> — real-time viz for gemot sessions",
-        "<a href="https://github.com/justinstimatze/winze">winze</a> — knowledge base that audits its own accuracy",
         "<a href="https://github.com/justinstimatze/calque">calque</a> — finds concepts defined in N places that silently diverged",
         "<a href="https://github.com/justinstimatze/defn">defn</a> — AI-native code database for Go",
         "<a href="https://github.com/justinstimatze/lexicon">lexicon</a> — lineage-grounded catalog of cognitive primitives",
@@ -100,7 +97,10 @@
         "<a href="https://github.com/justinstimatze/ticketvoice">ticketvoice</a> — gates ticket prose through cope and basanite",
         "<a href="https://github.com/justinstimatze/keyway">keyway</a> — injects model/project CLAUDE.md content on hook events",
         "<a href="https://github.com/justinstimatze/pennon">pennon</a> — Linear agent identity: actor=app, not your personal token",
-        "<a href="https://github.com/justinstimatze/linear-strict">linear-strict</a> — opinionated Linear MCP: description as state"
+        "<a href="https://github.com/justinstimatze/linear-strict">linear-strict</a> — opinionated Linear MCP: description as state",
+        "<a href="https://github.com/justinstimatze/pockets">pockets</a> — a named clipboard for terminals and coding agents",
+        "<a href="https://github.com/justinstimatze/tafereel">tafereel</a> — tracks a fleet of coding agents' work in git refs",
+        "<a href="https://github.com/justinstimatze/claude-mv">claude-mv</a> — migrates Claude Code state across directory moves"
       ]
     },
     {
@@ -154,7 +154,7 @@
   ],
   <strong>"metadata"</strong>: {
     <strong>"location"</strong>: "Berkeley, CA",
-    <strong>"lastUpdated"</strong>: "2026-12-08"
+    <strong>"lastUpdated"</strong>: "2026-12-09"
   }
 }
 </pre>
