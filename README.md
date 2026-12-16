@@ -29,13 +29,11 @@
       <strong>"description"</strong>: "Checked against real hook fires, not a config mention.",
       <strong>"tags"</strong>: ["claude-code", "hooks", "daily-driver"],
       <strong>"examples"</strong>: [
-        "<a href="https://github.com/justinstimatze/weir">weir</a> — capability layer for Claude Code's Bash habits",
         "<a href="https://github.com/justinstimatze/winze">winze</a> — knowledge base that audits its own accuracy",
         "<a href="https://github.com/justinstimatze/hindcast">hindcast</a> — calibrated wall-clock priors for Claude Code",
-        "<a href="https://github.com/justinstimatze/slimemold">slimemold</a> — anti-sycophancy guardrail",
         "<a href="https://github.com/justinstimatze/basanite">basanite</a> — vocab-tic detector for Claude Code output",
         "<a href="https://github.com/justinstimatze/because">because</a> — surfaces a known cause when its symptom reappears",
-        "<a href="https://github.com/justinstimatze/asksweep">asksweep</a> — records open questions and deferred work in one file",
+        "<a href="https://github.com/justinstimatze/asksweep">asksweep</a> — keeps the decisions and deferred work agents leave you",
         "<a href="https://github.com/justinstimatze/onsetter">onsetter</a> — delivers a CLAUDE.md note at the Write/Edit it targets",
         "<a href="https://github.com/justinstimatze/mcp-dispatch">mcp-dispatch</a> — local inter-agent messaging rail for MCP clients",
         "<a href="https://github.com/justinstimatze/demurrage">demurrage</a> — prices what each Claude Code hook actually costs",
@@ -52,12 +50,13 @@
         "<a href="https://github.com/justinstimatze/ismyaialive">ismyaialive</a> — pattern detection against research codebooks",
         "<a href="https://github.com/justinstimatze/plancheck">plancheck</a> — predicts which files agents will miss",
         "<a href="https://github.com/justinstimatze/cope">cope</a> — two-axis LLM output linter: voice card + structural checks",
-        "<a href="https://github.com/justinstimatze/capitulant">capitulant</a> — stuck tasks as license to scope-creep (experimental)",
+        "<a href="https://github.com/justinstimatze/capitulant">capitulant</a> — research: agents that scope-creep when stuck",
         "<a href="https://github.com/justinstimatze/couloir">couloir</a> — calibrates AI-coding maturity from observed CC behavior",
         "<a href="https://github.com/justinstimatze/spar">spar</a> — plants a synthetic bug in your diff, checks if you catch it",
         "<a href="https://github.com/justinstimatze/resection">resection</a> — two cold agents diff vision against implementation",
         "<a href="https://github.com/justinstimatze/tote">tote</a> — Claude Code hook that catches guesses stated as fact",
-        "<a href="https://github.com/justinstimatze/costrel">costrel</a> — hands a stuck sub-task to a pricier consultant model"
+        "<a href="https://github.com/justinstimatze/costrel">costrel</a> — hands a stuck sub-task to a pricier consultant model",
+        "<a href="https://github.com/justinstimatze/slimemold">slimemold</a> — anti-sycophancy guardrail"
       ]
     },
     {
@@ -69,7 +68,6 @@
         "<a href="https://github.com/justinstimatze/gemot">gemot</a> — structured deliberation MCP server",
         "<a href="https://github.com/justinstimatze/gemotvis">gemotvis</a> — real-time viz for gemot sessions",
         "<a href="https://github.com/justinstimatze/calque">calque</a> — finds concepts defined in N places that silently diverged",
-        "<a href="https://github.com/justinstimatze/defn">defn</a> — AI-native code database for Go",
         "<a href="https://github.com/justinstimatze/lexicon">lexicon</a> — lineage-grounded catalog of cognitive primitives",
         "<a href="https://github.com/justinstimatze/germline">germline</a> — laws, boundary, corpus, decision record for a repo"
       ]
@@ -80,12 +78,11 @@
       <strong>"description"</strong>: "Messaging, identity, config drift, cross-host state.",
       <strong>"tags"</strong>: ["claude-code", "go", "libraries"],
       <strong>"examples"</strong>: [
-        "<a href="https://github.com/justinstimatze/be-my-geminis">be-my-geminis</a> — routes Claude Code image Reads through Gemini Vision",
         "<a href="https://github.com/justinstimatze/saturday">saturday</a> — voice layer; speaks into your tmux pane (experimental)",
         "<a href="https://github.com/justinstimatze/leat">leat</a> — cross-host git-repo transport for mcp-dispatch",
         "<a href="https://github.com/justinstimatze/ettle">ettle</a> — surfaces team collisions pre-meeting (experimental)",
         "<a href="https://github.com/justinstimatze/crystal">crystal</a> — routes mechanical work off the frontier LLM (experimental)",
-        "<a href="https://github.com/justinstimatze/stull">stull</a> — Claude Code hooks as guarded state machines",
+        "<a href="https://github.com/justinstimatze/stull">stull</a> — hooks as state machines: Claude Code, Antigravity, Vibe",
         "<a href="https://github.com/justinstimatze/adit-code">adit-code</a> — finds files that cost agents the most tool calls",
         "<a href="https://github.com/justinstimatze/vidette">vidette</a> — audits and auto-fixes config drift across a repo fleet",
         "<a href="https://github.com/justinstimatze/gozim">gozim</a> — pure-Go ZIM file reader with fulltext search",
@@ -136,7 +133,8 @@
         "<a href="https://github.com/justinstimatze/flock">flock</a> — system-wide goose honks on every keypress (pure-Go evdev)",
         "<a href="https://github.com/justinstimatze/rtux">rtux</a> — freezes runaway apps under memory pressure; reversible",
         "<a href="https://github.com/justinstimatze/gusset">gusset</a> — syncs Firefox extension settings across your machines",
-        "<a href="https://github.com/justinstimatze/twip">twip</a> — a modern Flash: vector timeline → .swf that Ruffle plays"
+        "<a href="https://github.com/justinstimatze/twip">twip</a> — a modern Flash: vector timeline → .swf that Ruffle plays",
+        "<a href="https://github.com/justinstimatze/duet-bridge">duet-bridge</a> — double-click a ring to phone Claude's voice mode"
       ]
     }
   ],
@@ -154,7 +152,7 @@
   ],
   <strong>"metadata"</strong>: {
     <strong>"location"</strong>: "Berkeley, CA",
-    <strong>"lastUpdated"</strong>: "2026-12-09"
+    <strong>"lastUpdated"</strong>: "2026-12-16"
   }
 }
 </pre>
